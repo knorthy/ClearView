@@ -1,1 +1,1 @@
-# ClearView
+Checks manipulations 
